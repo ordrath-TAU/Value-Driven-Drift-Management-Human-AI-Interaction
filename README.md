@@ -25,8 +25,7 @@ When running the main execution script, two folders will automatically be genera
 - **`results/`** — Will house the Pandas DataFrames exported as `.csv` files representing Monte Carlo run aggregations and optimization sweeps.
 
 ## Installation & Requirements
-
-Requires Python 3.8+ and standard data science packages:
+All Monte Carlo simulations were executed using Python 3 in a Google Colab environment and verified locally on an Apple M4 Pro (48GB RAM). Total execution time is under 1 minute.
 
 ```bash
 pip install numpy pandas matplotlib scipy seaborn
